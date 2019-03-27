@@ -1,0 +1,1 @@
+- [Window Basics](https://github.com/nce3xin/dotfiles/wiki/Key-Bindings#window-basics)
