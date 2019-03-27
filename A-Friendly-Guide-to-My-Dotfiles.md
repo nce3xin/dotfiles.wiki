@@ -21,7 +21,7 @@ By `Mod` I mean the Super Key, usually known as "the Windows Key."
 There are ten workspaces.
 - `Mod+(Number)` - Go to that number workspace
 - `Mod+shift+(Number)` - Send window to that workspace
-### i3
+### i3wm
 - `Mod+shift+c` -  reload the configuration file
 - `Mod+shift+r` - restart i3 in place
 - `Mod+shift+e` - exit i3
