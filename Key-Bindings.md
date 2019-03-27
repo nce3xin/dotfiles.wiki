@@ -1,4 +1,3 @@
-# Key Bindings
 All of the bindings below are in the file `~/.config/i3/config` (easily accessible by typing `i3config` in the terminal, because I add an alias in `~/.zshrc` file) and can all be easily changed.
 
 By `Mod` I mean the Super Key, usually known as "the Windows Key."
