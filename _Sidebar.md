@@ -1,5 +1,5 @@
 - [Home](https://github.com/nce3xin/dotfiles/wiki)
-- [Installation](https://github.com/nce3xin/dotfiles/wiki/Installation-the-dotfiles-onto-a-new-system)
+- [Installation](https://github.com/nce3xin/dotfiles/wiki/Install-the-dotfiles-onto-a-new-system)
 - [Key Bindings](https://github.com/nce3xin/dotfiles/wiki/Key-Bindings)
   * [Window Basics](https://github.com/nce3xin/dotfiles/wiki/Key-Bindings#window-basics)
   * [Resize Window](https://github.com/nce3xin/dotfiles/wiki/Key-Bindings#resize-window)
